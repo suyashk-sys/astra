@@ -24,3 +24,6 @@ This is a static website and can be hosted on GitHub Pages at no cost for a publ
 - `styles.css` — visual design and responsive layout
 - `script.js` — intro animation, aircraft callouts and mobile navigation
 - `assets/astra-aircraft.webp` — supplied aircraft image
+
+## Expanded visual gallery
+The updated site includes a project aircraft image, a mapping-dashboard visual, and illustrative aerial/terrain/electronics/engineering photographs. The external reference photographs load from Unsplash and therefore require an internet connection. They are explicitly labelled as reference imagery, not ASTRA flight-test evidence.
