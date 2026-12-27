@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ASTRA | Quadplane VTOL UAV</title>
+<meta name="description" content="ASTRA is a Quadplane VTOL UAV developed at VPKBIET, Baramati, for aerial mapping and surveying.">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header><a class="mark" href="#home">ASTRA</a><button id="menu" aria-expanded="false">Menu</button>
+<nav><a href="#home">Home</a><a href="#aircraft">The aircraft</a><a href="#engineering">Engineering</a><a href="#applications">Applications</a><a href="#journey">Journey</a><a href="#team">Team</a><a href="#guides">Guides</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section id="home"><button id="skip">Skip intro</button>
+<svg class="draw" viewBox="0 0 800 500" aria-hidden="true"><circle cx="400" cy="250" r="190" pathLength="1"/><circle cx="400" cy="250" r="235" pathLength="1"/><path pathLength="1" d="M60 250H740M400 20V480"/></svg>
+<div class="title"><h1>ASTRA</h1><p>Engineering flight. Mapping possibilities.</p></div>
+<figure id="hero"><figcaption>Aircraft render coming soon</figcaption></figure>
+<div class="chips"><div>Configuration<b>Quadplane, lift + cruise</b></div><div>Primary mission<b>Aerial mapping</b></div><div>Current stage<b>Flight testing</b></div></div>
+<a class="scroll" href="#aircraft">Scroll to explore</a></section>
+
+<section id="aircraft"><h2>The aircraft</h2><p class="lead">ASTRA is a Quadplane: it takes off and lands vertically like a multirotor, then cruises on a fixed wing.</p>
+<ol class="cards"><li><h3>Vertical take-off</h3><p>Lift rotors raise the aircraft.</p></li><li><h3>Transition</h3><p>Forward thrust builds airspeed until the wing takes the load.</p></li><li><h3>Mapping cruise</h3><p>Wing-borne flight over the survey area.</p></li><li><h3>Return and land</h3><p>Transition back to rotor lift and descend.</p></li></ol>
+<h3>Explore the components</h3><div id="explorer"></div><div id="tabs"></div><div id="panel" aria-live="polite"></div>
+<h3>Technical specifications</h3><dl id="specs"></dl></section>
+
+<section id="engineering"><h2>Engineering &amp; technology</h2><p class="lead">The disciplines behind the airframe.</p><div class="cards">
+<article><h3>Aerodynamic design</h3><p>Balancing lift, drag and stability across hover and cruise.</p></article>
+<article><h3>Wing &amp; airfoil</h3><p>Planform and airfoil development for efficient cruise.</p></article>
+<article><h3>Propulsion</h3><p>Separate vertical-lift and forward-thrust systems.</p></article>
+<article><h3>Structures</h3><p>A light airframe that carries rotor and wing loads.</p></article>
+<article><h3>CAD modelling</h3><p>Digital design of parts and assemblies before manufacture.</p></article>
+<article><h3>Avionics</h3><p>Flight control, power and communication electronics.</p></article>
+<article><h3>Payload integration</h3><p>Accommodating mapping equipment within weight and balance limits.</p></article></div>
+<h3>CAD gallery</h3><div class="gallery" id="cad"></div><h3>Flight testing</h3><div class="gallery" id="flight"></div></section>
+
+<section id="applications"><h2>Applications</h2><p class="lead">These are intended applications. They are goals, not yet validated capabilities.</p><div class="cards">
+<article><h3>Aerial mapping</h3><p>Overlapping imagery for site maps.</p></article><article><h3>Land surveying</h3><p>A wider view of parcels and terrain.</p></article><article><h3>Construction monitoring</h3><p>Repeat flights to follow progress.</p></article><article><h3>Infrastructure inspection</h3><p>Visual checks of hard-to-reach assets.</p></article><article><h3>Terrain analysis</h3><p>Surface models from aerial data.</p></article></div></section>
+
+<section id="journey"><h2>Development journey</h2><ol class="timeline"><li>Concept development</li><li>CAD and engineering</li><li>Manufacturing and assembly</li><li class="now">Flight testing <span>Current stage</span></li><li class="next">Future development</li></ol>
+<h3>Documentation</h3><ul id="docs"></ul></section>
+<section id="team"><h2>The team</h2><div class="cards people" id="people"></div></section>
+<section id="guides"><h2>Project guides</h2><div class="cards people" id="guidelist"></div></section>
+<section id="contact"><h2>Contact</h2><p class="lead">Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering and Technology (VPKBIET), Baramati, Maharashtra, India.</p><p id="mail"></p></section>
+</main><footer>ASTRA, a VPKBIET student project</footer>
+<script src="js/data.js"></script><script src="js/main.js"></script></body></html>
